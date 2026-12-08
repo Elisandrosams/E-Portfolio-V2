@@ -652,9 +652,9 @@ BACKGROUND BUGS
     height: 300px
 }
 .bug-6 {
-    top: 80vh;
-    left: 5vw;
-    height: 300px
+    top: 60vh;
+    left: 1vw;
+    height: 500px
 }
 .bug-7 {
     top: 80vh;
@@ -712,4 +712,5 @@ BACKGROUND BUGS
     }
     .modal {
         padding: 40px;
+}
 }
