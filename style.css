@@ -624,7 +624,7 @@ BACKGROUND BUGS
 .bug-0 {
     top: 15vh;
     left: 5vw;
-    height: 300px
+    height: 45px
 }
 .bug-1 {
     top: 15vh;
@@ -634,7 +634,7 @@ BACKGROUND BUGS
 .bug-2 {
     top: 15vh;
     left: 80vw;
-    height: 300px
+    height: 50px
 }
 .bug-3 {
     top: 50vh;
@@ -649,7 +649,7 @@ BACKGROUND BUGS
 .bug-5 {
     top: 50vh;
     left: 80vw;
-    height: 300px
+    height: 45px
 }
 .bug-6 {
     top: 60vh;
@@ -659,7 +659,7 @@ BACKGROUND BUGS
 .bug-7 {
     top: 80vh;
     left: 50vw;
-    height: 300px
+    height: 50px
 }
 .bug-8 {
     top: 80vh;
